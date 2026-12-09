@@ -18,7 +18,7 @@ Here we focus on the animal more than other words in the sentence in the way, AI
 give weight to each word, and accordingly it generate output
 
 5. Self Supervised learning:
-    In this model will predicts thinks by its own i.e, if In photo I make one eye blank with some while square box and
+    In this model will predict thinks by its own i.e, if In photo I make one eye blank with some while square box and
     ask model to predict where the eye is looking, it would be the same direction in which other eye is looking.
  Another example of this if we give a sentence to model: The cat sat on the ___.
- In this it predict the last word by itself only
+ In this it predicts the last word by itself only
